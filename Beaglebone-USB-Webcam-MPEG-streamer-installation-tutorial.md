@@ -16,18 +16,18 @@ http://192.168.0.102:8080/stream.html
 ### sudo systemctl status rc-local
 ### sudo systemctl enable rc-local
 ### vim ~/stream_start.sh
-//add me [start]----------------
-cd /home/ubuntu/mjpg-streamer
-./mjpg_streamer -i "./input_uvc.so -y -n" -o "./output_http.so -w ./www"
-//add me [end]------------------
+### //add me [start]----------------
+### cd /home/ubuntu/mjpg-streamer
+### ./mjpg_streamer -i "./input_uvc.so -y -n" -o "./output_http.so -w ./www"
+### //add me [end]------------------
 ### chmod +x ~/stream_start.sh
 
 ### vim /etc/rc.local
-//add me [start]----------------
-sleep 20
-echo "[START] Streaming deamon" > /dev/kmsg
-sh /home/ubuntu/stream_start.sh &
-//add me [end]------------------
+### //add me [start]----------------
+### sleep 20
+### echo "[START] Streaming deamon" > /dev/kmsg
+### sh /home/ubuntu/stream_start.sh &
+### //add me [end]------------------
 
 # REF
 1. https://embeddedtweaks.wordpress.com/2015/04/02/beaglebone-usb-webcam-mpeg-streamer-installation-tutorial/
