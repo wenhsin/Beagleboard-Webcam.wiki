@@ -8,11 +8,11 @@
 ### sudo make install
 ### ./mjpg_streamer -i "./input_uvc.so -y -n" -o "./output_http.so -w ./www"
 
-## open browser
+# open browser
 http://192.168.0.102:8080/stream.html
 
 
-## How to Enable /etc/rc.local with Systemd
+# How to Enable /etc/rc.local with Systemd
 ### sudo systemctl status rc-local
 ### sudo systemctl enable rc-local
 ### vim ~/stream_start.sh
@@ -29,7 +29,7 @@ echo "[START] Streaming deamon" > /dev/kmsg
 sh /home/ubuntu/stream_start.sh &
 //add me [end]------------------
 
-## REF
+# REF
 1. https://embeddedtweaks.wordpress.com/2015/04/02/beaglebone-usb-webcam-mpeg-streamer-installation-tutorial/
 2. http://blake31113.github.io/2014/07/10/[%E5%88%86%E4%BA%AB][Raspberry-Pi-%E6%A8%B9%E8%8E%93%E6%B4%BE][Ras-PI-+-Webcam-+-MJPG-streamer-%E5%8D%B3%E6%99%82%E7%9B%A3%E6%8E%A7%E5%BD%B1%E8%B1%A1]/
 3. https://www.linuxbabe.com/linux-server/how-to-enable-etcrc-local-with-systemd
