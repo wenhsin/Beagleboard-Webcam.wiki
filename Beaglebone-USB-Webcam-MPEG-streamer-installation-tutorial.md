@@ -1,7 +1,7 @@
 
-$sudo apt-get install g++ curl pkg-config libv4l-dev libjpeg-dev build-essential libssl-dev vim cmake
-$sudo apt-get install imagemagick
-$wget https://github.com/shrkey/mjpg-streamer/raw/master/mjpg-streamer.tar.gz
+### sudo apt-get install g++ curl pkg-config libv4l-dev libjpeg-dev build-essential libssl-dev vim cmake
+### sudo apt-get install imagemagick
+### wget https://github.com/shrkey/mjpg-streamer/raw/master/mjpg-streamer.tar.gz
 $tar -xvf ./mjpg-streamer.tar.gz
 $cd mjpg-streamer
 $make
