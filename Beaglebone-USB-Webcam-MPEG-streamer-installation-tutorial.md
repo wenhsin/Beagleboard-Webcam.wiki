@@ -2,27 +2,27 @@
 ### sudo apt-get install g++ curl pkg-config libv4l-dev libjpeg-dev build-essential libssl-dev vim cmake
 ### sudo apt-get install imagemagick
 ### wget https://github.com/shrkey/mjpg-streamer/raw/master/mjpg-streamer.tar.gz
-$tar -xvf ./mjpg-streamer.tar.gz
-$cd mjpg-streamer
-$make
-$sudo make install
-$./mjpg_streamer -i "./input_uvc.so -y -n" -o "./output_http.so -w ./www"
+### tar -xvf ./mjpg-streamer.tar.gz
+### cd mjpg-streamer
+### make
+### sudo make install
+### ./mjpg_streamer -i "./input_uvc.so -y -n" -o "./output_http.so -w ./www"
 
 ## open browser
 http://192.168.0.102:8080/stream.html
 
 
 ## How to Enable /etc/rc.local with Systemd
-$sudo systemctl status rc-local
-$sudo systemctl enable rc-local
-$vim ~/stream_start.sh
+### sudo systemctl status rc-local
+### sudo systemctl enable rc-local
+### vim ~/stream_start.sh
 //add me [start]----------------
 cd /home/ubuntu/mjpg-streamer
 ./mjpg_streamer -i "./input_uvc.so -y -n" -o "./output_http.so -w ./www"
 //add me [end]------------------
-$chmod +x ~/stream_start.sh
+### chmod +x ~/stream_start.sh
 
-$vim /etc/rc.local
+### vim /etc/rc.local
 //add me [start]----------------
 sleep 20
 echo "[START] Streaming deamon" > /dev/kmsg
